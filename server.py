@@ -10,6 +10,9 @@ CORS(app)
 # TASK: Create a route for "/"
 # This route should return a JSON welcome message
 
+@app.route("/", methods=["GET"])
+def index():
+    return jsonify("Welcome!", 200)
 # TASK: Create a GET route for "/events"
 # This route should return the full list of events as JSON
 
