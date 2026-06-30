@@ -22,6 +22,10 @@ def index():
 # TASK: Create a GET route for "/events"
 # This route should return the full list of events as JSON
 
+@app.route("/events", methods=["GET"])
+def get_events():
+    return jsonify(events), 200
+
 # TASK: Create a POST route for "/events"
 # This route should:
 # 1. Get the JSON data from the request
